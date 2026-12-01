@@ -1,0 +1,11 @@
+timestamp,city,temperature,humidity,rainfall,alert
+2026-04-25 09:00:00,Mumbai,34,72,4,Normal
+2026-04-25 09:02:00,Delhi,42,48,1,Heat Alert
+2026-04-25 09:04:00,Chennai,31,85,3,High Humidity Alert
+2026-04-25 09:06:00,Bangalore,28,67,16,Heavy Rain Alert
+2026-04-25 09:08:00,Kolkata,36,79,7,Normal
+2026-04-25 09:10:00,Mumbai,41,70,2,Heat Alert
+2026-04-25 09:12:00,Delhi,30,82,5,High Humidity Alert
+2026-04-25 09:14:00,Chennai,27,75,18,Heavy Rain Alert
+2026-04-25 09:16:00,Bangalore,39,64,6,Normal
+2026-04-25 09:18:00,Kolkata,43,88,12,Heat Alert
